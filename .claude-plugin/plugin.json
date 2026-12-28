@@ -1,0 +1,9 @@
+{
+  "name": "regia",
+  "displayName": "Regia",
+  "version": "0.1.0",
+  "description": "Turns a request into a checkable brief, routes it to the cheapest model that can do it well, and keeps a short project context up to date across sessions.",
+  "author": { "name": "Gianluca De Nardi", "url": "https://github.com/GianlucaDeNardi" },
+  "repository": "https://github.com/GianlucaDeNardi/regia",
+  "keywords": ["prompting", "model-routing", "context", "agents"]
+}

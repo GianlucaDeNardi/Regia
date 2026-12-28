@@ -1,0 +1,12 @@
+{
+  "name": "gianlucadenardi",
+  "description": "Claude Code plugins by Gianluca De Nardi",
+  "owner": { "name": "Gianluca De Nardi" },
+  "plugins": [
+    {
+      "name": "regia",
+      "source": "./",
+      "description": "Task triage, model routing and a self-refreshing project context."
+    }
+  ]
+}
